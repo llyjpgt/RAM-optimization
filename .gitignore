@@ -1,0 +1,9 @@
+# Compiled binaries & build artifacts
+*.exe
+*.pdb
+*.tmp
+bin/
+obj/
+
+# Optional third-party proprietary font (not redistributed in repo)
+assets/SF-Pro.ttf
